@@ -1,0 +1,179 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Page Layout */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: #f1f1f1;
+  min-height: 100vh;
+}
+
+/* Left Sidebar */
+.left-section {
+  flex: 1;
+  min-width: 280px;
+  max-width: 350px;
+  background: #ffffff;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  
+}
+
+.profile-img {
+  width: 200px;
+  height: 200px;
+  
+  object-fit: fill;
+ border-radius: 10px;
+  display: block;
+  align-content: center;
+  margin: 20px auto;
+}
+
+.left-section h2 {
+  margin-bottom: 5px;
+}
+
+.role {
+  color: black;
+  font-weight: bold;
+  font-size: 20px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.left-section p {
+  margin: 5px 0;
+  color: #555;
+}
+
+.left-section hr {
+  margin: 20px 0;
+  border: 0.5px solid #ccc;
+}
+
+.left-section h3 {
+  text-align: left;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Skill Bars */
+.skill {
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.skill p {
+  font-size: 18px;
+}
+
+.bar {
+  background: #ddd;
+  border-radius: 10px;
+  height: 10px;
+  overflow: hidden;
+}
+
+.fill {
+  background: #009688;
+  height: 100%;
+  border-radius: 10px 0 0 10px;
+}
+
+/* Right Section */
+.right-section {
+  flex: 2;
+  background: #fff;
+ /* padding: 40px;*/
+  padding: 15px;
+  font-size: 20px;
+  border-radius: 8px;
+ /* box-shadow: inset 2px 0 5px rgba(0,0,0,0.05);*/
+  box-shadow: 0 0 4px rgba(0,0,0,0.05);
+}
+
+.right-section h2 {
+  color: #009688;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #009688;
+  display: inline-block;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+.exp-card, .edu-card {
+  margin-top: 5px;
+  padding: 15px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  font-size: 20px;
+  box-shadow: 0 0 4px rgba(0,0,0,0.05);
+}
+header {
+    background: #65a0ee;
+    color: white;
+    padding: 15px 0;
+}
+
+.navbar {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.exp-card h3, .edu-card h3 {
+  color: #333;
+}
+
+.date {
+  color: #009688;
+  font-size: 20px;
+  margin: 5px 0;
+}
+
+.icon{
+  width: 30px;
+  height: 30px;
+}
+
+a{
+  text-decoration: none;
+}
+
+.icons + p{
+  margin-top: 100px;
+  text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .left-section {
+    max-width: 100%;
+  }
+
+  .right-section {
+    padding: 20px;
+  }
+}
