@@ -91,7 +91,7 @@
 /* Right Section */
 .right-section {
   flex: 2;
-  background: #fff;
+  /* background: #f1bebe; */
  /* padding: 40px;*/
   padding: 15px;
   font-size: 20px;
@@ -114,7 +114,7 @@ section {
 .exp-card, .edu-card {
   margin-top: 5px;
   padding: 15px;
-  background: #f9f9f9;
+  /* background: #f9f9f9; */
   border-radius: 8px;
   font-size: 20px;
   box-shadow: 0 0 4px rgba(0,0,0,0.05);
@@ -127,10 +127,12 @@ header {
 
 .navbar {
   width: 90%;
+  height: 2.6rem;
   margin: auto;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  font-size: x-large;
 }
 
 .nav-links {
@@ -176,4 +178,24 @@ a{
   .right-section {
     padding: 20px;
   }
+}
+
+.about, .experience, .education{
+  height: 70vh;
+background: #2A7B9B;
+background: linear-gradient(2deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+display: flex;
+flex-direction: column;
+justify-content: center;
+margin: auto;
+padding: 0 5rem;
+}
+
+.footer{
+  background-color: #4288c2;
+  padding: 5rem;
+}
+
+section h2{
+  font-size: xx-large;
 }
